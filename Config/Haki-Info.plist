@@ -14,8 +14,10 @@
 			</array>
 		</dict>
 	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>NSCameraUsageDescription</key>
-	<string>Haki uses the camera when you take a photo of a meal, so it can estimate the calories and protein.</string>
+	<string>Haki uses the camera when you take a photo of a meal, so it can estimate the calories and protein, or of a piece of clothing, to add it to your wardrobe.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Haki uses your location to show restaurants and stores near you and their menus.</string>
 </dict>
