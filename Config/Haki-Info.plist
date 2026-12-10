@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Merged with the Info.plist keys Xcode generates from build settings. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>Haki auth callback</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>haki</string>
+			</array>
+		</dict>
+	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSCameraUsageDescription</key>
+	<string>Haki uses the camera when you take a photo of a meal, so it can estimate the calories and protein, or of a piece of clothing, to add it to your wardrobe.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Haki uses your location to show restaurants and stores near you and their menus.</string>
+</dict>
+</plist>
